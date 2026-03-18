@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="80" alt="pumt" />
+  <img src="https://pbs.twimg.com/profile_images/2034323146757783552/iqHI2pwH_400x400.jpg" width="80" alt="pumt" />
 </p>
 
 <h1 align="center">pumt</h1>
