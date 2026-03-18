@@ -1,0 +1,20 @@
+[
+  {
+    "id": "jupiter-api",
+    "title": "Jupiter Swap API",
+    "content": "Jupiter V6 Swap API:\n- Quote: GET https://quote-api.jup.ag/v6/quote?inputMint=...&outputMint=...&amount=...\n- Swap: POST https://quote-api.jup.ag/v6/swap\n- Token List: GET https://token.jup.ag/all\n\nRate limits: 600 requests/min for free tier.\nDocumentation: https://station.jup.ag/docs/apis/swap-api",
+    "type": "text"
+  },
+  {
+    "id": "helius-das",
+    "title": "Helius DAS API",
+    "content": "Helius Digital Asset Standard API:\n- getAsset: Returns metadata for a single asset\n- getAssetsByOwner: Returns all assets owned by a wallet\n- getAssetsByGroup: Returns assets in a collection\n\nEndpoint: https://mainnet.helius-rpc.com/?api-key=YOUR_KEY\nDocumentation: https://docs.helius.dev/solana-apis/digital-asset-standard-das-api",
+    "type": "text"
+  },
+  {
+    "id": "birdeye-api",
+    "title": "Birdeye Data API",
+    "content": "Birdeye API for market data:\n- Token Overview: GET /defi/token_overview?address=...\n- Price History: GET /defi/history_price?address=...&type=1H\n- OHLCV: GET /defi/ohlcv?address=...&type=1H\n\nBase URL: https://public-api.birdeye.so\nRequires API key in X-API-KEY header.",
+    "type": "text"
+  }
+]

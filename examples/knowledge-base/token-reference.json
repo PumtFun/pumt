@@ -1,0 +1,20 @@
+[
+  {
+    "id": "major-tokens",
+    "title": "Major Solana Tokens",
+    "content": "Key tokens on Solana:\n- SOL: Native token, address: So11111111111111111111111111111111111111112\n- USDC: Circle USD, address: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n- USDT: Tether USD, address: Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n- JUP: Jupiter, address: JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN\n- RAY: Raydium, address: 4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n- ORCA: Orca, address: orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE\n- BONK: Bonk, address: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263\n- WIF: dogwifhat, address: EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "type": "text"
+  },
+  {
+    "id": "token-standards",
+    "title": "Solana Token Standards",
+    "content": "Token programs on Solana:\n- SPL Token: Original token program (TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA)\n- Token-2022: Extended token program with transfer hooks, confidential transfers, etc.\n- Metaplex Token Metadata: Standard for on-chain metadata (name, symbol, image URI)\n\nAll pumt agent tokens use SPL Token standard with Metaplex metadata.",
+    "type": "text"
+  },
+  {
+    "id": "stablecoin-mints",
+    "title": "Stablecoin Mint Addresses",
+    "content": "Solana stablecoins:\n- USDC (Circle): EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v (6 decimals)\n- USDT (Tether): Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB (6 decimals)\n- UXD: 7kbnvuGBxxj8AG9qp8Scn56muWGaRaFqxg1FsRp3PaFT (6 decimals)\n- USDH (Hubble): USDH1SM1ojwWUga67PGrgFWUHibbjqMvuMaDkRJTgkX (6 decimals)",
+    "type": "text"
+  }
+]

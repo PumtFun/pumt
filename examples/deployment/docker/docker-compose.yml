@@ -1,0 +1,78 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ../../../
+      dockerfile: Dockerfile
+    ports:
+      - "8787:8787"
+    environment:
+      - PORT=8787
+      - DATABASE_URL=postgresql://pumt:pumt@postgres:5432/pumt
+      - REDIS_URL=redis://redis:6379
+      - PAYMENT_MODE=pump-sdk
+      - LLM_API_KEY=${LLM_API_KEY}
+      - FRONTEND_ORIGIN=http://localhost:5173
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  buyback-worker:
+    build:
+      context: ../../../
+      dockerfile: Dockerfile
+    command: ["node", "dist/workers/buyback.js"]
+    environment:
+      - DATABASE_URL=postgresql://pumt:pumt@postgres:5432/pumt
+      - REDIS_URL=redis://redis:6379
+      - BUYBACK_INTERVAL_MS=3600000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ../../../
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: pumt
+      POSTGRES_PASSWORD: pumt
+      POSTGRES_DB: pumt
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pumt"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:

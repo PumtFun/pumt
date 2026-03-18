@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rug-patterns",
+    "title": "Known Rug Pull Patterns",
+    "content": "Common rug pull indicators to check:\n1. Single wallet holds >80% of total supply\n2. Liquidity is unlocked or lock expires within 7 days\n3. No contract verification or source code available\n4. Deployer wallet has created >10 tokens in the past 30 days\n5. Token metadata is mutable (can be changed after launch)\n6. Freeze authority is retained by deployer\n7. Sudden large transfers from deployer to new wallets\n8. Social media accounts created within 48 hours of token launch",
+    "type": "text"
+  },
+  {
+    "id": "dex-list",
+    "title": "Solana DEX Aggregators",
+    "content": "Primary DEXes to check for liquidity:\n- Jupiter (jup.ag) — main aggregator, best routing\n- Raydium — AMM with concentrated liquidity\n- Orca — user-friendly AMM with whirlpools\n- Meteora — dynamic AMM with DLMM pools\n- Phoenix — on-chain order book",
+    "type": "text"
+  },
+  {
+    "id": "risk-thresholds",
+    "title": "Risk Score Thresholds",
+    "content": "Risk scoring guidelines:\n- 1-2: Very low risk. Established project, deep liquidity, distributed holders.\n- 3-4: Low risk. Good fundamentals, minor concerns.\n- 5-6: Medium risk. Some red flags, proceed with caution.\n- 7-8: High risk. Multiple red flags, significant concerns.\n- 9-10: Critical risk. Strong indicators of scam or rug pull. Recommend avoid.\n\nAlways recommend 'sell' or 'strong_sell' for scores above 7.",
+    "type": "text"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "@pumt/cli",
+  "version": "0.3.0",
+  "description": "Command-line interface for the pumt protocol",
+  "type": "module",
+  "bin": {
+    "pumt": "dist/bin.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@pumt/core": "workspace:*",
+    "@pumt/sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT"
+}
